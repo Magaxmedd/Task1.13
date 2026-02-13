@@ -1,0 +1,15 @@
+.tanitim-vereqi {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.card {
+    width: 45%;
+    display: inline-block;
+    margin: 10px;
+    vertical-align: top;
+}
+
+.card img {
+    width: 100%;
+}
